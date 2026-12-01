@@ -50,6 +50,4 @@ This is an educational project and **not financial advice**. Results use histori
 
 ---
 
-## 👤 Author
 
-**<Your Name>** – [LinkedIn](https://linkedin.com/in/<your-profile>) · [GitHub](https://github.com/<your-username>)
