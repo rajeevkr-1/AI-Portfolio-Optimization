@@ -2,9 +2,7 @@
 
 **Intelligent Indian Portfolio Optimization Platform**
 
-MarketMind AI is a Streamlit-based web app that builds an optimized portfolio from Indian stocks and ETFs,
-based on your investment amount and risk profile.
-It also runs macroeconomic stress tests and answers market questions using AI-powered news search.
+MarketMind AI is a Streamlit-based web app that builds an optimized portfolio from Indian stocks and ETFs, based on your investment amount and risk profile. It also runs macroeconomic stress tests and answers market questions using AI-powered news search.
 
 ---
 
@@ -15,17 +13,30 @@ It also runs macroeconomic stress tests and answers market questions using AI-po
 - **Performance Metrics** – Expected Return, Volatility and Sharpe Ratio
 - **Portfolio Health Score** – Gauge-based score with a BUY / HOLD / SELL recommendation, plus strengths and risks
 - **Macroeconomic Stress Testing** – Simulate scenarios like an RBI rate hike and see projected portfolio impact, top losers and beneficiaries
-- **AI Insights & News** – Contextual search engine that retrieves relevant news and generates AI insights tailored to your portfolio
+- **AI Insights & News** – Contextual search engine that retrieves relevant news (FAISS vector search) and generates insights with Gemini, tailored to your portfolio
+
 
 
 
 ## 🛠️ Tech Stack
 
-Python · Streamlit · Plotly · yfinance · Pandas · NumPy · SciPy · LLM + vector search (RAG)
+Python · Streamlit · Plotly · yfinance · Pandas · NumPy · SciPy · FAISS · Sentence Embeddings · Gemini API
+
+---
+
+Run the app:
+
+```bash
+streamlit run final_app.py
+```
+
+---
 
 
-##Project structure
 
+## 📁 Project Structure
+
+```
 AI_PORTFOLIO_OPTIMIZATION/
 ├── final_app.py              # Main Streamlit dashboard (run this)
 ├── main.py                   # Core portfolio optimization logic
@@ -49,5 +60,4 @@ AI_PORTFOLIO_OPTIMIZATION/
 This is an educational project and **not financial advice**. Results use historical data and illustrative scenario assumptions.
 
 ---
-
 
